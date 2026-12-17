@@ -14,6 +14,8 @@
   <img alt=".NET 8" src="https://img.shields.io/badge/.NET-8-512BD4?logo=dotnet&logoColor=white">
   <img alt="Sem telemetria" src="https://img.shields.io/badge/telemetria-nenhuma-2ea44f">
   <img alt="Idiomas" src="https://img.shields.io/badge/idiomas-EN%20%7C%20PT--BR%20%7C%20ES-D97757">
+  <a href="https://github.com/canndidojs/emberbar/releases/latest"><img alt="Versão" src="https://img.shields.io/github/v/release/canndidojs/emberbar?label=vers%C3%A3o"></a>
+  <img alt="Downloads" src="https://img.shields.io/github/downloads/canndidojs/emberbar/total?label=downloads">
 </p>
 
 <p align="center">
